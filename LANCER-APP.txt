@@ -1,0 +1,65 @@
+========================================
+ COMMENT LANCER LE QUIZ (LOCAL)
+========================================
+
+1. Ouvrir le Terminal
+   -> Cmd + Espace, tape "Terminal", Entree
+
+2. Taper ces 2 commandes :
+
+   cd ~/Desktop/"APP MARS26"
+   npm run dev
+
+3. Ouvrir ton navigateur (Chrome, Safari...)
+   et aller sur :
+
+   http://localhost:5173
+
+4. Pour arreter l'app :
+   Dans le Terminal, appuie sur Ctrl + C
+
+
+========================================
+ METTRE EN LIGNE AVEC GITHUB PAGES
+ (100% GRATUIT - pour telephone)
+========================================
+
+ETAPE 1 : Creer le repo sur GitHub
+-----------------------------------
+- Va sur https://github.com/new
+- Nom du repo : commodity-quiz
+- Laisse en Public
+- Clique "Create repository"
+
+ETAPE 2 : Pousser le code (une seule fois)
+-------------------------------------------
+Ouvre le Terminal et tape :
+
+   cd ~/Desktop/"APP MARS26"
+   git add -A
+   git commit -m "initial commit"
+   git remote add origin https://github.com/TON-USERNAME/commodity-quiz.git
+   git push -u origin main
+
+(Remplace TON-USERNAME par ton pseudo GitHub)
+
+ETAPE 3 : Deployer
+-------------------
+   npm run deploy
+
+ETAPE 4 : Activer GitHub Pages
+-------------------------------
+- Va sur ton repo GitHub > Settings > Pages
+- Source : "Deploy from a branch"
+- Branch : gh-pages / root
+- Clique Save
+
+ETAPE 5 : Ouvre sur ton telephone !
+------------------------------------
+   https://TON-USERNAME.github.io/commodity-quiz/
+
+Pour METTRE A JOUR plus tard, refais juste :
+   cd ~/Desktop/"APP MARS26"
+   npm run deploy
+
+========================================
